@@ -1,5 +1,7 @@
 # Azure Storage Data Loss & Recovery Lab
 
+---
+
 ## Objective
 Simulate a real-world data loss scenario in Azure Blob Storage and successfully recover deleted data using built-in protection features such as soft delete and versioning. Extend the lab by implementing lifecycle management and RBAC to demonstrate data governance and access control.
 
